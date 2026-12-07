@@ -1,0 +1,20 @@
+{
+  "name": "lkp-4b",
+  "version": "1.0.0",
+  "description": "LKP 4B: Integrasi REST API Express dengan MongoDB Atlas menggunakan Mongoose",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Muhammad Syarofi Kunaedi (240511024 - TI24D)",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
